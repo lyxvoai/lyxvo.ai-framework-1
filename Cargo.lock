@@ -56,6 +56,13 @@ name = "lyxvo-ai-json"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-log"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-json",
+]
+
+[[package]]
 name = "lyxvo-ai-mime"
 version = "0.1.0"
 

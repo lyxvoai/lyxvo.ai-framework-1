@@ -1,0 +1,25 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-log"
+description = "Structured logging for Lyxvo.ai: levels, per-target filters, text and JSON lines"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "log", "logging", "structured", "json"]
+categories = ["development-tools::debugging", "web-programming"]
+
+[dependencies]
+lyxvo-ai-json.workspace = true
+
+[lints]
+workspace = true
