@@ -28,7 +28,7 @@ generation and interactive browser parts compiled to WebAssembly.
 | Crate | Purpose | Status |
 |---|---|---|
 | `lyxvo-ai` | Main crate, re-exports every layer | started |
-| `lyxvo-ai-runtime` | Async executor and I/O reactor | planned |
+| `lyxvo-ai-runtime` | Async executor, blocking pool, timers | in progress |
 | `lyxvo-ai-http` | HTTP/1.1 parser and responses | planned |
 | `lyxvo-ai-server` | Router, middleware, request handling | planned |
 | `lyxvo-ai-json` | JSON encoding and decoding | planned |

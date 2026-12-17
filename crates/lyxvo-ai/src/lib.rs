@@ -15,6 +15,9 @@
 
 #![forbid(unsafe_code)]
 
+/// The Lyxvo.ai async runtime: executor, blocking pool and timers.
+pub use lyxvo_ai_runtime as runtime;
+
 /// Product name, as shown in generated HTML, HTTP headers and logs.
 pub const BRAND: &str = "Lyxvo.ai";
 

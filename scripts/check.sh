@@ -27,6 +27,7 @@ while IFS= read -r file; do
 done < <(git ls-files --cached --others --exclude-standard '*.rs' '*Cargo.toml' '*.sh')
 
 while IFS= read -r line; do
+    [ -z "$line" ] && continue
     name=${line%% *}
     case "$name" in
         lyxvo-ai | lyxvo-ai-*) ;;
