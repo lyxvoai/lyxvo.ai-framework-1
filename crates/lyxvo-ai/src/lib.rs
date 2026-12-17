@@ -18,6 +18,9 @@
 /// The Lyxvo.ai async runtime: executor, blocking pool and timers.
 pub use lyxvo_ai_runtime as runtime;
 
+/// Lyxvo.ai HTTP/1.1: parsing, framing, chunked bodies and serialization.
+pub use lyxvo_ai_http as http;
+
 /// Product name, as shown in generated HTML, HTTP headers and logs.
 pub const BRAND: &str = "Lyxvo.ai";
 

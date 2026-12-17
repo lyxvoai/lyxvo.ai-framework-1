@@ -6,8 +6,13 @@ version = 4
 name = "lyxvo-ai"
 version = "0.1.0"
 dependencies = [
+ "lyxvo-ai-http",
  "lyxvo-ai-runtime",
 ]
+
+[[package]]
+name = "lyxvo-ai-http"
+version = "0.1.0"
 
 [[package]]
 name = "lyxvo-ai-runtime"

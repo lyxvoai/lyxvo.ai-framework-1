@@ -20,6 +20,7 @@ categories.workspace = true
 
 [dependencies]
 lyxvo-ai-runtime.workspace = true
+lyxvo-ai-http.workspace = true
 
 [lints]
 workspace = true
