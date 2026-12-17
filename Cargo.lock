@@ -12,6 +12,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-hex"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-http"
 version = "0.1.0"
 
