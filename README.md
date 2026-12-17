@@ -54,6 +54,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-form` | Form data and query strings (`x-www-form-urlencoded`) |
 | `lyxvo-ai-cookie` | Cookie parsing, `Set-Cookie` building, signed values |
 | `lyxvo-ai-random` | OS randomness, tokens, seedable generator |
+| `lyxvo-ai-uuid` | UUID v4 and time-ordered v7 |
 
 ## Roadmap
 

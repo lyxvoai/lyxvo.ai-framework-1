@@ -85,3 +85,10 @@ version = "0.1.0"
 dependencies = [
  "lyxvo-ai-hex",
 ]
+
+[[package]]
+name = "lyxvo-ai-uuid"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-random",
+]
