@@ -56,6 +56,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-random` | OS randomness, tokens, seedable generator |
 | `lyxvo-ai-uuid` | UUID v4 and time-ordered v7 |
 | `lyxvo-ai-log` | Structured logging, text and JSON lines |
+| `lyxvo-ai-slug` | SEO-friendly URL slugs from titles |
 
 ## Roadmap
 

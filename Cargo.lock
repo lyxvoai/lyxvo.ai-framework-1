@@ -94,6 +94,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-slug"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-uuid"
 version = "0.1.0"
 dependencies = [

@@ -1,0 +1,24 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-slug"
+description = "URL slugs for Lyxvo.ai: readable, SEO-friendly paths from titles in any Latin script"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "slug", "url", "seo", "permalink"]
+categories = ["text-processing", "web-programming"]
+
+[dependencies]
+
+[lints]
+workspace = true
