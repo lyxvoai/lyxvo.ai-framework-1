@@ -52,6 +52,10 @@ name = "lyxvo-ai-http"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-json"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-mime"
 version = "0.1.0"
 

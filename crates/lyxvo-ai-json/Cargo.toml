@@ -1,0 +1,24 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-json"
+description = "JSON parsing, building and serialization for Lyxvo.ai, strict RFC 8259"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "json", "parser", "serialization", "web"]
+categories = ["encoding", "parser-implementations", "web-programming"]
+
+[dependencies]
+
+[lints]
+workspace = true
