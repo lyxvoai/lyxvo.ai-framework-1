@@ -1,0 +1,36 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["PT LYXVO DIGITAL TEKNOLOGI"]
+license = "MIT OR Apache-2.0"
+homepage = "https://lyxvo.ai"
+repository = "https://github.com/lyxvoai/lyxvo.ai-framework-1"
+documentation = "https://lyxvo.ai"
+keywords = ["lyxvo-ai", "web", "framework", "fullstack", "ssr"]
+categories = ["web-programming", "web-programming::http-server"]
+
+# Lyxvo.ai is built from scratch on the Rust standard library only.
+# Third-party crates are not allowed in [workspace.dependencies].
+[workspace.dependencies]
+lyxvo-ai = { path = "crates/lyxvo-ai", version = "0.1.0" }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

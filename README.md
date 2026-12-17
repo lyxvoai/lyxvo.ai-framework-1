@@ -1,0 +1,81 @@
+<!--
+  Lyxvo.ai: Rust fullstack framework
+  Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+  https://lyxvo.ai
+  SPDX-License-Identifier: MIT OR Apache-2.0
+-->
+
+# Lyxvo.ai
+
+**A Rust fullstack web framework, built from scratch by PT LYXVO DIGITAL TEKNOLOGI.**
+
+Lyxvo.ai covers the whole stack in one technology: its own async runtime,
+HTTP server, router, reactive views, server-side rendering, static site
+generation and interactive browser parts compiled to WebAssembly.
+
+- **From scratch.** Built on the Rust standard library only. No third-party crates.
+- **HTML first.** Every page is rendered on the server or at build time, so
+  view-source shows the full content and search engines read it without JavaScript.
+- **Zero JavaScript by default.** Only the interactive parts of a page (sparks)
+  load code, and only when they are needed.
+- **SEO built in.** Typed meta tags and JSON-LD, sitemap, robots.txt, feeds and
+  SEO checks at build time.
+
+> Status: early development (Phase 1, backend foundation). Not ready for production.
+
+## Crates
+
+| Crate | Purpose | Status |
+|---|---|---|
+| `lyxvo-ai` | Main crate, re-exports every layer | started |
+| `lyxvo-ai-runtime` | Async executor and I/O reactor | planned |
+| `lyxvo-ai-http` | HTTP/1.1 parser and responses | planned |
+| `lyxvo-ai-server` | Router, middleware, request handling | planned |
+| `lyxvo-ai-json` | JSON encoding and decoding | planned |
+| `lyxvo-ai-macros` | `lyxvo_ai!` templates and attributes | planned |
+| `lyxvo-ai-reactive` | `Pulse<T>`, `Echo<T>`, `on_change` | planned |
+| `lyxvo-ai-dom` | Browser bindings for WebAssembly | planned |
+| `lyxvo-ai-content` | Markdown content collections | planned |
+| `lyxvo-ai-cli` | `lyxvo-ai new / dev / build / nginx` | planned |
+
+## Roadmap
+
+1. **Backend foundation:** runtime, HTTP, server and router, JSON.
+2. **Server rendering:** `lyxvo_ai!` templates, file-based routes, layouts.
+3. **Frontend:** reactive state, WebAssembly sparks, hydration, `#[lyxvo_ai::bridge]`.
+4. **Content sites:** markdown collections, static build, dev server with reload.
+5. **Performance:** native I/O reactors (epoll, kqueue, IOCP), HTTP/2.
+
+## Deployment
+
+Lyxvo.ai serves plain HTTP. Put it behind Nginx or another reverse proxy that
+handles HTTPS. `lyxvo-ai nginx` will generate a ready configuration.
+
+## Development
+
+```bash
+cargo test --workspace
+```
+
+```bash
+scripts/check.sh
+```
+
+`scripts/check.sh` enforces the project rules: the Lyxvo.ai header in every
+source file, `lyxvo-ai` crate naming, and no third-party crates.
+
+## Bahasa Indonesia
+
+Lyxvo.ai adalah framework web fullstack Rust yang dibangun dari nol oleh
+PT LYXVO DIGITAL TEKNOLOGI, hanya dengan standard library Rust. Halaman
+di-render di server sehingga isinya lengkap saat view-source dan ramah SEO,
+tanpa JavaScript kecuali bagian yang interaktif.
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT License](LICENSE-MIT), at your option.
+
+---
+
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
