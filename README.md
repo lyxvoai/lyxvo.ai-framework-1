@@ -38,6 +38,19 @@ generation and interactive browser parts compiled to WebAssembly.
 | `lyxvo-ai-content` | Markdown content collections | planned |
 | `lyxvo-ai-cli` | `lyxvo-ai new / dev / build / nginx` | planned |
 
+## Building blocks
+
+Small standalone crates, each usable on its own and published on crates.io.
+
+| Crate | Purpose |
+|---|---|
+| `lyxvo-ai-hex` | Hexadecimal encoding and decoding |
+| `lyxvo-ai-base64` | Base64, standard and URL-safe, strict decoding |
+| `lyxvo-ai-sha256` | SHA-256 hashing |
+| `lyxvo-ai-hmac` | HMAC-SHA256 with constant-time verification |
+| `lyxvo-ai-mime` | Media types from file extensions, `Content-Type` parsing |
+| `lyxvo-ai-html` | HTML escaping for text and attributes |
+
 ## Roadmap
 
 1. **Backend foundation:** runtime, HTTP, server and router, JSON.
