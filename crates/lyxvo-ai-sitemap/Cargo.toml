@@ -1,0 +1,25 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-sitemap"
+description = "XML sitemaps and sitemap indexes for Lyxvo.ai sites, with hreflang alternates"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "sitemap", "seo", "xml", "hreflang"]
+categories = ["web-programming", "template-engine"]
+
+[dependencies]
+lyxvo-ai-html.workspace = true
+
+[lints]
+workspace = true

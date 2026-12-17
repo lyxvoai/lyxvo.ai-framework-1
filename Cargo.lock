@@ -105,6 +105,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-sitemap"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-html",
+]
+
+[[package]]
 name = "lyxvo-ai-slug"
 version = "0.1.0"
 
