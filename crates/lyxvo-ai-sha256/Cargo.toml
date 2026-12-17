@@ -1,0 +1,27 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-sha256"
+description = "Lyxvo.ai SHA-256: streaming SHA-256 hashing (FIPS 180-4), built from scratch by PT LYXVO DIGITAL TEKNOLOGI."
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "sha256", "sha2", "hash", "digest"]
+categories = ["cryptography", "algorithms"]
+
+[dependencies]
+
+[dev-dependencies]
+lyxvo-ai-hex.workspace = true
+
+[lints]
+workspace = true

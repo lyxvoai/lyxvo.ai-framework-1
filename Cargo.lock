@@ -34,3 +34,10 @@ dependencies = [
  "lyxvo-ai-http",
  "lyxvo-ai-runtime",
 ]
+
+[[package]]
+name = "lyxvo-ai-sha256"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-hex",
+]
