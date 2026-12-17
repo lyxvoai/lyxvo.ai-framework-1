@@ -58,6 +58,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-log` | Structured logging, text and JSON lines |
 | `lyxvo-ai-slug` | SEO-friendly URL slugs from titles |
 | `lyxvo-ai-crc32` | CRC-32 and CRC-32C checksums |
+| `lyxvo-ai-sha1` | SHA-1 for protocols that require it |
 
 ## Roadmap
 

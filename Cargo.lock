@@ -91,6 +91,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-sha1"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-hex",
+]
+
+[[package]]
 name = "lyxvo-ai-sha256"
 version = "0.1.0"
 dependencies = [
