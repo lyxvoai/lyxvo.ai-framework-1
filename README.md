@@ -52,6 +52,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-html` | HTML escaping for text and attributes |
 | `lyxvo-ai-percent` | Percent-encoding with URL standard byte sets |
 | `lyxvo-ai-form` | Form data and query strings (`x-www-form-urlencoded`) |
+| `lyxvo-ai-cookie` | Cookie parsing, `Set-Cookie` building, signed values |
 
 ## Roadmap
 

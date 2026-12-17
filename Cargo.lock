@@ -16,6 +16,15 @@ name = "lyxvo-ai-base64"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-cookie"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-base64",
+ "lyxvo-ai-hmac",
+ "lyxvo-ai-http",
+]
+
+[[package]]
 name = "lyxvo-ai-form"
 version = "0.1.0"
 dependencies = [
