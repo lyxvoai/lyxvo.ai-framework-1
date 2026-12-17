@@ -30,7 +30,7 @@ generation and interactive browser parts compiled to WebAssembly.
 | `lyxvo-ai` | Main crate, re-exports every layer | started |
 | `lyxvo-ai-runtime` | Async executor, blocking pool, timers | in progress |
 | `lyxvo-ai-http` | HTTP/1.1 parsing, framing, chunked bodies | in progress |
-| `lyxvo-ai-server` | Router, middleware, request handling | planned |
+| `lyxvo-ai-server` | Router, middleware, state, HTTP server | in progress |
 | `lyxvo-ai-json` | JSON encoding and decoding | planned |
 | `lyxvo-ai-macros` | `lyxvo_ai!` templates and attributes | planned |
 | `lyxvo-ai-reactive` | `Pulse<T>`, `Echo<T>`, `on_change` | planned |
