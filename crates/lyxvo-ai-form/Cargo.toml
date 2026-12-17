@@ -1,0 +1,25 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-form"
+description = "application/x-www-form-urlencoded parsing and serialization for Lyxvo.ai"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "form", "urlencoded", "query-string", "web"]
+categories = ["encoding", "web-programming"]
+
+[dependencies]
+lyxvo-ai-percent.workspace = true
+
+[lints]
+workspace = true
