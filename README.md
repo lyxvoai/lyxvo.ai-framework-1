@@ -57,6 +57,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-uuid` | UUID v4 and time-ordered v7 |
 | `lyxvo-ai-log` | Structured logging, text and JSON lines |
 | `lyxvo-ai-slug` | SEO-friendly URL slugs from titles |
+| `lyxvo-ai-crc32` | CRC-32 and CRC-32C checksums |
 
 ## Roadmap
 

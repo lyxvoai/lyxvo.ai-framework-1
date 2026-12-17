@@ -25,6 +25,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-crc32"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-form"
 version = "0.1.0"
 dependencies = [
