@@ -1,0 +1,26 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-markdown"
+description = "Markdown to HTML for Lyxvo.ai content sites: safe by default, heading anchors, tables"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "markdown", "html", "commonmark", "content"]
+categories = ["text-processing", "template-engine", "web-programming"]
+
+[dependencies]
+lyxvo-ai-html.workspace = true
+lyxvo-ai-slug.workspace = true
+
+[lints]
+workspace = true

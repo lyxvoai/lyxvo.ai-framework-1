@@ -67,6 +67,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-markdown"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-html",
+ "lyxvo-ai-slug",
+]
+
+[[package]]
 name = "lyxvo-ai-mime"
 version = "0.1.0"
 
