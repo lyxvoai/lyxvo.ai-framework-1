@@ -1,0 +1,24 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-base64"
+description = "Lyxvo.ai base64: strict standard and URL-safe base64, built from scratch by PT LYXVO DIGITAL TEKNOLOGI."
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "base64", "encoding", "decoding", "url-safe"]
+categories = ["encoding"]
+
+[dependencies]
+
+[lints]
+workspace = true
