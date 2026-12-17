@@ -60,6 +60,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-crc32` | CRC-32 and CRC-32C checksums |
 | `lyxvo-ai-sha1` | SHA-1 for protocols that require it |
 | `lyxvo-ai-sitemap` | XML sitemaps and sitemap indexes |
+| `lyxvo-ai-toml` | TOML 1.0 parser for configuration |
 
 ## Roadmap
 

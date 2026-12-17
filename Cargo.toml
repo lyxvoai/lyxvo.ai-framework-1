@@ -43,6 +43,7 @@ lyxvo-ai-slug = { path = "crates/lyxvo-ai-slug", version = "0.1.0" }
 lyxvo-ai-crc32 = { path = "crates/lyxvo-ai-crc32", version = "0.1.0" }
 lyxvo-ai-sha1 = { path = "crates/lyxvo-ai-sha1", version = "0.1.0" }
 lyxvo-ai-sitemap = { path = "crates/lyxvo-ai-sitemap", version = "0.1.0" }
+lyxvo-ai-toml = { path = "crates/lyxvo-ai-toml", version = "0.1.0" }
 
 [workspace.lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
