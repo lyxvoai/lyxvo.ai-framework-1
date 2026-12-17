@@ -40,6 +40,10 @@ name = "lyxvo-ai-mime"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-percent"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-runtime"
 version = "0.1.0"
 

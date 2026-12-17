@@ -50,6 +50,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-hmac` | HMAC-SHA256 with constant-time verification |
 | `lyxvo-ai-mime` | Media types from file extensions, `Content-Type` parsing |
 | `lyxvo-ai-html` | HTML escaping for text and attributes |
+| `lyxvo-ai-percent` | Percent-encoding with URL standard byte sets |
 
 ## Roadmap
 
