@@ -36,6 +36,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-gzip"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-crc32",
+]
+
+[[package]]
 name = "lyxvo-ai-hex"
 version = "0.1.0"
 
