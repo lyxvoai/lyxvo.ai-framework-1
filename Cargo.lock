@@ -101,6 +101,16 @@ name = "lyxvo-ai-json"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-jwt"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-base64",
+ "lyxvo-ai-hmac",
+ "lyxvo-ai-json",
+ "lyxvo-ai-random",
+]
+
+[[package]]
 name = "lyxvo-ai-log"
 version = "0.1.0"
 dependencies = [

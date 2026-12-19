@@ -74,6 +74,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-semver` | Semantic versions and requirements |
 | `lyxvo-ai-multipart` | multipart/form-data uploads |
 | `lyxvo-ai-csrf` | CSRF tokens and origin checks |
+| `lyxvo-ai-jwt` | JSON Web Tokens with strict validation |
 
 ## Roadmap
 
