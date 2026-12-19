@@ -62,6 +62,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-sitemap` | XML sitemaps and sitemap indexes |
 | `lyxvo-ai-toml` | TOML 1.0 parser for configuration |
 | `lyxvo-ai-markdown` | Markdown to HTML, safe by default |
+| `lyxvo-ai-gzip` | Deflate, zlib and gzip with decompression limits |
 
 ## Roadmap
 
