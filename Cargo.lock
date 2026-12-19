@@ -12,6 +12,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "lyxvo-ai-accept"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-base64"
 version = "0.1.0"
 
