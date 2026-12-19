@@ -16,6 +16,10 @@ name = "lyxvo-ai-base64"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-cache-control"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-cookie"
 version = "0.1.0"
 dependencies = [
