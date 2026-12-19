@@ -4,11 +4,35 @@ version = 4
 
 [[package]]
 name = "lyxvo-ai"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
+ "lyxvo-ai-accept",
+ "lyxvo-ai-cache-control",
+ "lyxvo-ai-cookie",
+ "lyxvo-ai-cors",
+ "lyxvo-ai-csrf",
+ "lyxvo-ai-etag",
+ "lyxvo-ai-gzip",
+ "lyxvo-ai-html",
  "lyxvo-ai-http",
+ "lyxvo-ai-httpdate",
+ "lyxvo-ai-json",
+ "lyxvo-ai-jwt",
+ "lyxvo-ai-log",
+ "lyxvo-ai-markdown",
+ "lyxvo-ai-mime",
+ "lyxvo-ai-multipart",
+ "lyxvo-ai-random",
+ "lyxvo-ai-range",
+ "lyxvo-ai-rate-limit",
+ "lyxvo-ai-robots",
  "lyxvo-ai-runtime",
  "lyxvo-ai-server",
+ "lyxvo-ai-sitemap",
+ "lyxvo-ai-slug",
+ "lyxvo-ai-toml",
+ "lyxvo-ai-uuid",
+ "lyxvo-ai-websocket",
 ]
 
 [[package]]

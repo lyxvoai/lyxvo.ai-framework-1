@@ -21,13 +21,64 @@ generation and interactive browser parts compiled to WebAssembly.
 - **SEO built in.** Typed meta tags and JSON-LD, sitemap, robots.txt, feeds and
   SEO checks at build time.
 
-> Status: early development (Phase 1, backend foundation). Not ready for production.
+> Status: `lyxvo-ai` 0.2.0 is usable for server-rendered sites and JSON APIs.
+> Templates, reactive views and the CLI are still in development.
+
+## Quickstart
+
+```toml
+[dependencies]
+lyxvo-ai = "0.2"
+```
+
+```rust
+use lyxvo_ai::prelude::*;
+use lyxvo_ai::robots::RobotsTxt;
+
+fn main() -> std::io::Result<()> {
+    App::new()
+        .around(middleware::security_headers())
+        .around(middleware::compress())
+        .around(middleware::conditional())
+        .get("/", |_req: Request| async {
+            Page::new("Lyxvo.ai")
+                .description("Pages rendered on the server.")
+                .canonical("https://example.com/")
+                .body("<h1>Hello from Lyxvo.ai</h1>")
+        })
+        .get("/api/health", |_req: Request| async {
+            Json(json::Map::new().with("ok", true))
+        })
+        .get("/assets/@@path", Files::new("public"))
+        .get("/robots.txt", seo::robots(RobotsTxt::allow_all("https://example.com/sitemap.xml")))
+        .listen("127.0.0.1:8080")
+}
+```
+
+What 0.2.0 gives you:
+
+- **Pages** with title, description, canonical, hreflang, Open Graph and JSON-LD.
+- **Static files** with ETags, Last-Modified, byte ranges, 304 answers, path
+  traversal protection and immutable caching for fingerprinted names.
+- **Middleware:** gzip compression, conditional requests, security headers,
+  CORS, rate limiting and request logs.
+- **Content collections** from markdown files with TOML front matter, tags,
+  drafts, headings and sitemap entries.
+- **JSON** replies and request parsing with clear 400 and 415 answers.
+- Every building block below, re-exported as a module (`lyxvo_ai::jwt`,
+  `lyxvo_ai::csrf`, `lyxvo_ai::websocket`, ...).
+
+A full example site with a blog lives in `crates/lyxvo-ai/examples/site.rs`:
+
+```bash
+cargo run -p lyxvo-ai --example site
+```
 
 ## Crates
 
 | Crate | Purpose | Status |
 |---|---|---|
-| `lyxvo-ai` | Main crate, re-exports every layer | started |
+| `lyxvo-ai` | Main crate: app, middleware, pages, files, content, SEO | 0.2.0 usable |
 | `lyxvo-ai-runtime` | Async executor, blocking pool, timers | in progress |
 | `lyxvo-ai-http` | HTTP/1.1 parsing, framing, chunked bodies | in progress |
 | `lyxvo-ai-server` | Router, middleware, state, HTTP server | in progress |
@@ -35,7 +86,6 @@ generation and interactive browser parts compiled to WebAssembly.
 | `lyxvo-ai-macros` | `lyxvo_ai!` templates and attributes | planned |
 | `lyxvo-ai-reactive` | `Pulse<T>`, `Echo<T>`, `on_change` | planned |
 | `lyxvo-ai-dom` | Browser bindings for WebAssembly | planned |
-| `lyxvo-ai-content` | Markdown content collections | planned |
 | `lyxvo-ai-cli` | `lyxvo-ai new / dev / build / nginx` | planned |
 
 ## Building blocks

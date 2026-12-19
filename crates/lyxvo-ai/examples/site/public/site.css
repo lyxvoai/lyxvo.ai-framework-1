@@ -1,0 +1,7 @@
+/* Lyxvo.ai: Rust fullstack framework
+   Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+   https://lyxvo.ai
+   SPDX-License-Identifier: MIT OR Apache-2.0 */
+
+body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1d1d1f; }
+header a { font-weight: 700; text-decoration: none; color: inherit; }
