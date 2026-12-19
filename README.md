@@ -66,6 +66,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-websocket` | WebSocket handshake, frames and messages |
 | `lyxvo-ai-cors` | CORS policies and preflight answers |
 | `lyxvo-ai-httpdate` | HTTP date formatting and parsing |
+| `lyxvo-ai-etag` | ETags and conditional requests |
 
 ## Roadmap
 

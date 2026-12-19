@@ -33,6 +33,15 @@ name = "lyxvo-ai-crc32"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-etag"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-base64",
+ "lyxvo-ai-httpdate",
+ "lyxvo-ai-sha256",
+]
+
+[[package]]
 name = "lyxvo-ai-form"
 version = "0.1.0"
 dependencies = [
