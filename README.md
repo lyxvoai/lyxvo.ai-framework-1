@@ -68,6 +68,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-httpdate` | HTTP date formatting and parsing |
 | `lyxvo-ai-etag` | ETags and conditional requests |
 | `lyxvo-ai-cache-control` | Cache-Control building and parsing |
+| `lyxvo-ai-range` | Range requests and 206 Partial Content |
 
 ## Roadmap
 

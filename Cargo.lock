@@ -115,6 +115,10 @@ name = "lyxvo-ai-random"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-range"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-runtime"
 version = "0.1.0"
 
