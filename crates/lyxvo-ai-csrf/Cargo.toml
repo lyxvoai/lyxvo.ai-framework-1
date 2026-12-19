@@ -1,0 +1,27 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-csrf"
+description = "CSRF protection with signed session-bound tokens and origin checks for Lyxvo.ai"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "csrf", "security", "forms", "http"]
+categories = ["web-programming::http-server", "authentication"]
+
+[dependencies]
+lyxvo-ai-base64.workspace = true
+lyxvo-ai-hmac.workspace = true
+lyxvo-ai-random.workspace = true
+
+[lints]
+workspace = true

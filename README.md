@@ -73,6 +73,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-robots` | robots.txt building and RFC 9309 matching |
 | `lyxvo-ai-semver` | Semantic versions and requirements |
 | `lyxvo-ai-multipart` | multipart/form-data uploads |
+| `lyxvo-ai-csrf` | CSRF tokens and origin checks |
 
 ## Roadmap
 

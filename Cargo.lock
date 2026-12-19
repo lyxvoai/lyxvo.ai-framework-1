@@ -41,6 +41,15 @@ name = "lyxvo-ai-crc32"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-csrf"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-base64",
+ "lyxvo-ai-hmac",
+ "lyxvo-ai-random",
+]
+
+[[package]]
 name = "lyxvo-ai-etag"
 version = "0.1.0"
 dependencies = [
