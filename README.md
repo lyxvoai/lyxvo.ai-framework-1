@@ -65,6 +65,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-gzip` | Deflate, zlib and gzip with decompression limits |
 | `lyxvo-ai-websocket` | WebSocket handshake, frames and messages |
 | `lyxvo-ai-cors` | CORS policies and preflight answers |
+| `lyxvo-ai-httpdate` | HTTP date formatting and parsing |
 
 ## Roadmap
 

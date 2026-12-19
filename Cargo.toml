@@ -48,6 +48,7 @@ lyxvo-ai-markdown = { path = "crates/lyxvo-ai-markdown", version = "0.1.0" }
 lyxvo-ai-gzip = { path = "crates/lyxvo-ai-gzip", version = "0.1.0" }
 lyxvo-ai-websocket = { path = "crates/lyxvo-ai-websocket", version = "0.1.0" }
 lyxvo-ai-cors = { path = "crates/lyxvo-ai-cors", version = "0.1.0" }
+lyxvo-ai-httpdate = { path = "crates/lyxvo-ai-httpdate", version = "0.1.0" }
 
 [workspace.lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
