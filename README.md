@@ -71,6 +71,7 @@ Small standalone crates, each usable on its own and published on crates.io.
 | `lyxvo-ai-range` | Range requests and 206 Partial Content |
 | `lyxvo-ai-accept` | Content, language and encoding negotiation |
 | `lyxvo-ai-robots` | robots.txt building and RFC 9309 matching |
+| `lyxvo-ai-semver` | Semantic versions and requirements |
 
 ## Roadmap
 

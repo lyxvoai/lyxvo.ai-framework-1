@@ -131,6 +131,10 @@ name = "lyxvo-ai-runtime"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-semver"
+version = "0.1.0"
+
+[[package]]
 name = "lyxvo-ai-server"
 version = "0.1.0"
 dependencies = [
