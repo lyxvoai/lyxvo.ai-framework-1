@@ -27,4 +27,4 @@ assert_eq!(unescape("&copy; &#x2014;"), "© —");
 
 ---
 
-© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai) · [siappergi.com](https://siappergi.com/)

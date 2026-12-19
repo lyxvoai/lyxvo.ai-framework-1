@@ -23,4 +23,4 @@ let hash: [u8; 2] = lyxvo_ai_hex::decode_array("beef").unwrap();
 
 ---
 
-© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai) · [siappergi.com](https://siappergi.com/)

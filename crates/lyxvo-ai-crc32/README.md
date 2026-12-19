@@ -28,4 +28,4 @@ assert_eq!(crc.finish(), 0xcbf4_3926);
 
 ---
 
-© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai) · [siappergi.com](https://siappergi.com/)

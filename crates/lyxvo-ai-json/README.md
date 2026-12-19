@@ -30,4 +30,4 @@ assert_eq!(to_string_script_safe(&state), r#"{"title":"\u003c/script\u003e"}"#);
 
 ---
 
-© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai) · [siappergi.com](https://siappergi.com/)

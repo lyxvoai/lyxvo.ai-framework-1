@@ -29,4 +29,4 @@ assert_eq!(encode("a b#c", MY_SET), "a%20b%23c");
 
 ---
 
-© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai) · [siappergi.com](https://siappergi.com/)

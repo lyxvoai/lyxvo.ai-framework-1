@@ -24,4 +24,4 @@ assert_eq!(lyxvo_ai_base64::decode_url("-_8").unwrap(), [0xfb, 0xff]);
 
 ---
 
-© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai) · [siappergi.com](https://siappergi.com/)

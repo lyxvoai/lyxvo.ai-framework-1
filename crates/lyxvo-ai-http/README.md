@@ -44,4 +44,4 @@ LYXVO_AI_FUZZ_ITERATIONS=5000000 cargo test -p lyxvo-ai-http --release --test fu
 
 ---
 
-© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai)
+© 2026 PT LYXVO DIGITAL TEKNOLOGI · [Lyxvo.ai](https://lyxvo.ai) · [siappergi.com](https://siappergi.com/)
