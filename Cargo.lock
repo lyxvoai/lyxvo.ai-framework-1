@@ -140,3 +140,12 @@ version = "0.1.0"
 dependencies = [
  "lyxvo-ai-random",
 ]
+
+[[package]]
+name = "lyxvo-ai-websocket"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-base64",
+ "lyxvo-ai-random",
+ "lyxvo-ai-sha1",
+]

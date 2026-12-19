@@ -1,0 +1,27 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-websocket"
+description = "WebSocket (RFC 6455) handshake, frames and messages for Lyxvo.ai, built from scratch"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "websocket", "rfc6455", "realtime", "web"]
+categories = ["network-programming", "web-programming::websocket"]
+
+[dependencies]
+lyxvo-ai-base64.workspace = true
+lyxvo-ai-random.workspace = true
+lyxvo-ai-sha1.workspace = true
+
+[lints]
+workspace = true
