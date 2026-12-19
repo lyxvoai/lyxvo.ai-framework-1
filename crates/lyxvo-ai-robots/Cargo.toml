@@ -1,0 +1,24 @@
+# Lyxvo.ai: Rust fullstack framework
+# Copyright (c) 2026 PT LYXVO DIGITAL TEKNOLOGI
+# https://lyxvo.ai
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+[package]
+name = "lyxvo-ai-robots"
+description = "robots.txt building and RFC 9309 matching for Lyxvo.ai sites"
+readme = "README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+documentation.workspace = true
+keywords = ["lyxvo-ai", "robots", "seo", "crawler", "rfc9309"]
+categories = ["web-programming", "parser-implementations"]
+
+[dependencies]
+
+[lints]
+workspace = true

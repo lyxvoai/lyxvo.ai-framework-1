@@ -53,6 +53,7 @@ lyxvo-ai-etag = { path = "crates/lyxvo-ai-etag", version = "0.1.0" }
 lyxvo-ai-cache-control = { path = "crates/lyxvo-ai-cache-control", version = "0.1.0" }
 lyxvo-ai-range = { path = "crates/lyxvo-ai-range", version = "0.1.0" }
 lyxvo-ai-accept = { path = "crates/lyxvo-ai-accept", version = "0.1.0" }
+lyxvo-ai-robots = { path = "crates/lyxvo-ai-robots", version = "0.1.0" }
 
 [workspace.lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
