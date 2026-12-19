@@ -111,6 +111,13 @@ name = "lyxvo-ai-mime"
 version = "0.1.0"
 
 [[package]]
+name = "lyxvo-ai-multipart"
+version = "0.1.0"
+dependencies = [
+ "lyxvo-ai-random",
+]
+
+[[package]]
 name = "lyxvo-ai-percent"
 version = "0.1.0"
 

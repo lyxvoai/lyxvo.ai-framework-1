@@ -55,6 +55,7 @@ lyxvo-ai-range = { path = "crates/lyxvo-ai-range", version = "0.1.0" }
 lyxvo-ai-accept = { path = "crates/lyxvo-ai-accept", version = "0.1.0" }
 lyxvo-ai-robots = { path = "crates/lyxvo-ai-robots", version = "0.1.0" }
 lyxvo-ai-semver = { path = "crates/lyxvo-ai-semver", version = "0.1.0" }
+lyxvo-ai-multipart = { path = "crates/lyxvo-ai-multipart", version = "0.1.0" }
 
 [workspace.lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
